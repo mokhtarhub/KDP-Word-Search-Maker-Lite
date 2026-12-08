@@ -1,0 +1,3 @@
+*_output/
+!examples/animals_output/
+__pycache__/

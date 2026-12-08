@@ -1,0 +1,444 @@
+{
+  "title": "Animals and Everyday Word Search",
+  "subtitle": "25 Fun Puzzles with Solutions",
+  "author": "Your Name",
+  "year": 2026,
+  "trim": [
+    8.5,
+    11
+  ],
+  "difficulty": "medium",
+  "grid_size": 15,
+  "cover_color": "#2E5A88",
+  "back_text": [
+    "A relaxing word search book with 25 puzzles about animals, food, sports, space and more.",
+    "Solutions are included at the back of the book."
+  ],
+  "puzzles": [
+    {
+      "title": "Farm Animals",
+      "words": [
+        "COW",
+        "HORSE",
+        "PIG",
+        "SHEEP",
+        "GOAT",
+        "CHICKEN",
+        "DUCK",
+        "DONKEY",
+        "TURKEY",
+        "LLAMA",
+        "ROOSTER",
+        "GOOSE"
+      ]
+    },
+    {
+      "title": "Jungle",
+      "words": [
+        "TIGER",
+        "MONKEY",
+        "PARROT",
+        "JAGUAR",
+        "GORILLA",
+        "TOUCAN",
+        "PYTHON",
+        "SLOTH",
+        "TAPIR",
+        "LEOPARD",
+        "FROG",
+        "IGUANA"
+      ]
+    },
+    {
+      "title": "Ocean Life",
+      "words": [
+        "WHALE",
+        "DOLPHIN",
+        "SHARK",
+        "OCTOPUS",
+        "SQUID",
+        "TURTLE",
+        "STARFISH",
+        "CRAB",
+        "LOBSTER",
+        "SEAL",
+        "CORAL",
+        "JELLYFISH"
+      ]
+    },
+    {
+      "title": "Birds",
+      "words": [
+        "EAGLE",
+        "ROBIN",
+        "SPARROW",
+        "OWL",
+        "HAWK",
+        "PIGEON",
+        "PELICAN",
+        "FLAMINGO",
+        "HERON",
+        "CROW",
+        "FALCON",
+        "WREN"
+      ]
+    },
+    {
+      "title": "Bugs",
+      "words": [
+        "BEETLE",
+        "WEEVIL",
+        "BUTTERFLY",
+        "MOTH",
+        "LADYBUG",
+        "CRICKET",
+        "WASP",
+        "DRAGONFLY",
+        "FIREFLY",
+        "TERMITE",
+        "FLEA",
+        "MANTIS"
+      ]
+    },
+    {
+      "title": "Pets",
+      "words": [
+        "DOG",
+        "CAT",
+        "HAMSTER",
+        "RABBIT",
+        "GOLDFISH",
+        "PARAKEET",
+        "GERBIL",
+        "TORTOISE",
+        "FERRET",
+        "CANARY",
+        "PUPPY",
+        "KITTEN"
+      ]
+    },
+    {
+      "title": "Safari",
+      "words": [
+        "LION",
+        "ZEBRA",
+        "GIRAFFE",
+        "ELEPHANT",
+        "RHINO",
+        "HIPPO",
+        "CHEETAH",
+        "HYENA",
+        "GAZELLE",
+        "BUFFALO",
+        "OSTRICH",
+        "WARTHOG"
+      ]
+    },
+    {
+      "title": "Arctic",
+      "words": [
+        "POLAR BEAR",
+        "WALRUS",
+        "PENGUIN",
+        "ARCTIC FOX",
+        "ORCA",
+        "NARWHAL",
+        "PUFFIN",
+        "SNOWY OWL",
+        "CARIBOU",
+        "LEMMING",
+        "ERMINE",
+        "MUSKOX"
+      ]
+    },
+    {
+      "title": "Forest",
+      "words": [
+        "DEER",
+        "BEAR",
+        "FOX",
+        "SQUIRREL",
+        "OPOSSUM",
+        "RACCOON",
+        "BADGER",
+        "MOOSE",
+        "WOLF",
+        "CHIPMUNK",
+        "HEDGEHOG",
+        "BOAR"
+      ]
+    },
+    {
+      "title": "Reptiles",
+      "words": [
+        "LIZARD",
+        "SNAKE",
+        "GECKO",
+        "CROCODILE",
+        "ALLIGATOR",
+        "CHAMELEON",
+        "COBRA",
+        "VIPER",
+        "SKINK",
+        "TORTOISE",
+        "ANOLE",
+        "KOMODO"
+      ]
+    },
+    {
+      "title": "Fruits",
+      "words": [
+        "APPLE",
+        "BANANA",
+        "ORANGE",
+        "GRAPE",
+        "MANGO",
+        "PEACH",
+        "CHERRY",
+        "LEMON",
+        "KIWI",
+        "PAPAYA",
+        "PLUM",
+        "MELON"
+      ]
+    },
+    {
+      "title": "Vegetables",
+      "words": [
+        "CARROT",
+        "POTATO",
+        "ONION",
+        "TOMATO",
+        "PEPPER",
+        "BROCCOLI",
+        "SPINACH",
+        "CABBAGE",
+        "LETTUCE",
+        "RADISH",
+        "CELERY",
+        "GARLIC"
+      ]
+    },
+    {
+      "title": "Breakfast",
+      "words": [
+        "PANCAKES",
+        "WAFFLES",
+        "CEREAL",
+        "TOAST",
+        "BACON",
+        "EGGS",
+        "OATMEAL",
+        "YOGURT",
+        "MUFFIN",
+        "BAGEL",
+        "JUICE",
+        "COFFEE"
+      ]
+    },
+    {
+      "title": "Desserts",
+      "words": [
+        "ECLAIR",
+        "COOKIE",
+        "BROWNIE",
+        "STRUDEL",
+        "PUDDING",
+        "CUPCAKE",
+        "DONUT",
+        "SUNDAE",
+        "FUDGE",
+        "TART",
+        "CUSTARD",
+        "MOUSSE"
+      ]
+    },
+    {
+      "title": "Sports",
+      "words": [
+        "SOCCER",
+        "TENNIS",
+        "GOLF",
+        "HOCKEY",
+        "RUGBY",
+        "BOXING",
+        "CYCLING",
+        "SKIING",
+        "ROWING",
+        "SURFING",
+        "ARCHERY",
+        "KARATE"
+      ]
+    },
+    {
+      "title": "Weather",
+      "words": [
+        "SUNNY",
+        "CLOUDY",
+        "DRIZZLE",
+        "SNOW",
+        "STORM",
+        "THUNDER",
+        "WIND",
+        "FOG",
+        "HAIL",
+        "BREEZE",
+        "RAINBOW",
+        "FROST"
+      ]
+    },
+    {
+      "title": "Space",
+      "words": [
+        "PLANET",
+        "QUASAR",
+        "COMET",
+        "GALAXY",
+        "ROCKET",
+        "ORBIT",
+        "METEOR",
+        "NEBULA",
+        "ASTEROID",
+        "MOON",
+        "ECLIPSE",
+        "SATURN"
+      ]
+    },
+    {
+      "title": "Music",
+      "words": [
+        "GUITAR",
+        "PIANO",
+        "DRUMS",
+        "VIOLIN",
+        "FLUTE",
+        "TRUMPET",
+        "CELLO",
+        "HARP",
+        "BANJO",
+        "CHOIR",
+        "MELODY",
+        "RHYTHM"
+      ]
+    },
+    {
+      "title": "Colors",
+      "words": [
+        "RED",
+        "BLUE",
+        "GREEN",
+        "YELLOW",
+        "PURPLE",
+        "ORANGE",
+        "PINK",
+        "BROWN",
+        "SILVER",
+        "GOLD",
+        "TURQUOISE",
+        "MAROON"
+      ]
+    },
+    {
+      "title": "Kitchen",
+      "words": [
+        "SPOON",
+        "FORK",
+        "KNIFE",
+        "PLATE",
+        "BOWL",
+        "KETTLE",
+        "OVEN",
+        "WHISK",
+        "LADLE",
+        "SPATULA",
+        "TOASTER",
+        "BLENDER"
+      ]
+    },
+    {
+      "title": "Garden",
+      "words": [
+        "FLOWER",
+        "SEED",
+        "SHOVEL",
+        "RAKE",
+        "HOSE",
+        "TULIP",
+        "DAISY",
+        "ROSE",
+        "SOIL",
+        "COMPOST",
+        "HEDGE",
+        "BENCH"
+      ]
+    },
+    {
+      "title": "Travel",
+      "words": [
+        "PASSPORT",
+        "LUGGAGE",
+        "TICKET",
+        "AIRPORT",
+        "HOTEL",
+        "MAP",
+        "CAMERA",
+        "BEACH",
+        "CRUISE",
+        "TRAIN",
+        "VISA",
+        "SOUVENIR"
+      ]
+    },
+    {
+      "title": "School",
+      "words": [
+        "PENCIL",
+        "ERASER",
+        "RULER",
+        "TEACHER",
+        "DESK",
+        "BACKPACK",
+        "LIBRARY",
+        "RECESS",
+        "HOMEWORK",
+        "CRAYON",
+        "MARKER",
+        "NOTEBOOK"
+      ]
+    },
+    {
+      "title": "Jobs",
+      "words": [
+        "DOCTOR",
+        "NURSE",
+        "PILOT",
+        "CHEF",
+        "FARMER",
+        "BAKER",
+        "LAWYER",
+        "DENTIST",
+        "PLUMBER",
+        "ARTIST",
+        "SCIENTIST",
+        "FIREFIGHTER"
+      ]
+    },
+    {
+      "title": "Seasons",
+      "words": [
+        "SPRING",
+        "SUMMER",
+        "AUTUMN",
+        "WINTER",
+        "HARVEST",
+        "BLOSSOM",
+        "SUNSHINE",
+        "LEAVES",
+        "SNOWMAN",
+        "PICNIC",
+        "PUMPKIN",
+        "SLED"
+      ]
+    }
+  ]
+}
